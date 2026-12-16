@@ -4,8 +4,8 @@
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SKILL="$ROOT/SKILL.md"
-EXAMPLES="$ROOT/examples/examples.md"
+SKILL="$ROOT/skills/no-yes/SKILL.md"
+EXAMPLES="$ROOT/skills/no-yes/examples/examples.md"
 fail=0
 
 err() { echo "FAIL: $*"; fail=1; }
@@ -18,7 +18,7 @@ grep -q '^disable-model-invocation: true$' "$SKILL" || err "skill must be manual
 
 # Files SKILL.md points at must exist
 for ref in $(grep -o '`SKILL_DIR/[^`]*`' "$SKILL" | tr -d '`' | sed 's|^SKILL_DIR/||' | sort -u); do
-  [[ -f "$ROOT/$ref" ]] || err "SKILL.md references missing file $ref"
+  [[ -f "$(dirname "$SKILL")/$ref" ]] || err "SKILL.md references missing file $ref"
 done
 
 # Each example section: a "## " heading, then a reply

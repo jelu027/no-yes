@@ -14,7 +14,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "no-yes"
-INCLUDE = ["SKILL.md", "LICENSE", "references", "examples"]
+SKILL = ROOT / "skills" / NAME
+INCLUDE = ["references", "examples"]
 ALLOWED_KEYS = {"name", "description", "license", "allowed-tools", "metadata", "compatibility"}
 
 
@@ -51,18 +52,17 @@ def main():
     out_dir.mkdir(exist_ok=True)
     out = out_dir / f"{NAME}.zip"
 
-    skill_md = web_skill_md((ROOT / "SKILL.md").read_text(encoding="utf-8"))
+    skill_md = web_skill_md((SKILL / "SKILL.md").read_text(encoding="utf-8"))
     errors = validate(skill_md)
     if errors:
         sys.exit("Invalid SKILL.md for upload: " + "; ".join(errors))
 
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr(f"{NAME}/SKILL.md", skill_md)
-        for item in INCLUDE[1:]:
-            path = ROOT / item
-            files = [path] if path.is_file() else sorted(p for p in path.rglob("*") if p.is_file())
-            for f in files:
-                z.write(f, f"{NAME}/{f.relative_to(ROOT).as_posix()}")
+        z.write(ROOT / "LICENSE", f"{NAME}/LICENSE")
+        for item in INCLUDE:
+            for f in sorted(p for p in (SKILL / item).rglob("*") if p.is_file()):
+                z.write(f, f"{NAME}/{f.relative_to(SKILL).as_posix()}")
 
     with zipfile.ZipFile(out) as z:
         names = z.namelist()
