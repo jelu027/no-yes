@@ -1,0 +1,17 @@
+{
+  "name": "no-yes",
+  "description": "The no-yes Claude Code skill: says no first, then finds the yes.",
+  "owner": {
+    "name": "jelu027",
+    "email": "claudy0027@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "no-yes",
+      "source": "./",
+      "description": "Says no first, then finds the yes. Every no comes with a yes you can build.",
+      "version": "0.3.0",
+      "category": "productivity"
+    }
+  ]
+}

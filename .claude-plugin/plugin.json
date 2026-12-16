@@ -1,0 +1,13 @@
+{
+  "name": "no-yes",
+  "version": "0.3.0",
+  "description": "Says no first, then finds the yes: the strongest reason not to do it, the smallest version worth building, and the one fact that would change the answer.",
+  "author": {
+    "name": "jelu027",
+    "email": "claudy0027@gmail.com"
+  },
+  "homepage": "https://github.com/jelu027/no-yes",
+  "repository": "https://github.com/jelu027/no-yes",
+  "license": "MIT",
+  "keywords": ["skill", "code-review", "pushback", "planning"]
+}
