@@ -17,7 +17,7 @@ grep -q '^description: ' "$SKILL" || err "SKILL.md needs a description"
 grep -q '^disable-model-invocation: true$' "$SKILL" || err "skill must be manual-only"
 
 # Files SKILL.md points at must exist
-for ref in $(grep -o '`\(references\|examples\)/[^`]*`' "$SKILL" | tr -d '`' | sort -u); do
+for ref in $(grep -o '`SKILL_DIR/[^`]*`' "$SKILL" | tr -d '`' | sed 's|^SKILL_DIR/||' | sort -u); do
   [[ -f "$ROOT/$ref" ]] || err "SKILL.md references missing file $ref"
 done
 

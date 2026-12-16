@@ -11,6 +11,8 @@ The idea to judge: $ARGUMENTS
 
 Every no comes with a yes you can build.
 
+`SKILL_DIR` below means this skill's base directory (shown when the skill loads).
+
 If `$ARGUMENTS` is empty, ask "What are you thinking of doing?" and stop.
 
 ## Step 1: Look before you judge
@@ -20,7 +22,8 @@ what calls them, and any config, tests or numbers that bear on it. Use search, n
 a tour of the repo. A few targeted reads is usually enough.
 
 If there is no codebase (a plan, a design, a question), judge from what the user
-gave you and say so in one line.
+gave you and start the reply with "(No code to check; judging from your
+description.)".
 
 ## The rule that matters most: no invented objections
 
@@ -35,7 +38,7 @@ with exactly:
 then build it right away, as asked. Skip Steps 2 to 5.
 
 Saying "No objection" is a correct result, not a failure. A weak or generic
-objection is worse than none. See `references/real-vs-invented.md`.
+objection is worse than none. See `SKILL_DIR/references/real-vs-invented.md`.
 
 ## Step 2: No
 
@@ -71,7 +74,7 @@ Reply "yes" to build that version, or "original" to build what you asked for.
 ```
 
 Then stop. Don't edit any files yet. For the tone and length to aim for, see
-`examples/examples.md`.
+`SKILL_DIR/examples/examples.md`.
 
 ## Step 6: Go
 
