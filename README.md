@@ -24,6 +24,16 @@ no-yes is a Claude Code skill that checks your actual code first. It gives you t
 
 ## Install
 
+### Claude web and desktop app
+
+1. Download `no-yes.zip` from the [latest release](https://github.com/jelu027/no-yes/releases/latest).
+2. In Claude, open **Settings**, find **Skills**, and upload the zip. Skills need code execution turned on.
+3. In any chat, type `/no-yes` and your idea. Paste or attach the code it should judge, since there's no repo to read.
+
+The zip is built by CI from this repo. To build it yourself: `python scripts/package.py` writes `dist/no-yes.zip`.
+
+### Claude Code (terminal, IDE, desktop app's Code tab)
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/jelu027/no-yes/main/install.sh | bash
 ```
