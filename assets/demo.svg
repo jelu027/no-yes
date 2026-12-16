@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Example: /no-yes add Redis caching. No: the slow page makes 40 queries. Yes: combine them into 2 queries. Flip: if it's still over 200 ms, add Redis.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19px; }
+      .prompt { fill: #8b949e; }
+      .cmd { fill: #a5d6ff; }
+      .user { fill: #f0f6fc; }
+      .no { fill: #ff7b72; font-weight: 700; }
+      .yes { fill: #7ee787; font-weight: 700; }
+      .flip { fill: #f2cc60; font-weight: 700; }
+      .body { fill: #c9d1d9; }
+      .dim { fill: #6e7681; }
+      .code { fill: #d2a8ff; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="420" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M0 16A16 16 0 0 1 16 0H984A16 16 0 0 1 1000 16V44H0Z" fill="#161b22"/>
+  <path d="M0 44H1000" stroke="#30363d" stroke-width="2"/>
+  <circle cx="26" cy="22" r="7" fill="#ff7b72"/>
+  <circle cx="50" cy="22" r="7" fill="#f2cc60"/>
+  <circle cx="74" cy="22" r="7" fill="#7ee787"/>
+  <text x="500" y="28" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">claude</text>
+
+  <g class="mono">
+    <text x="32" y="92"><tspan class="prompt">&gt; </tspan><tspan class="cmd">/no-yes</tspan><tspan class="user"> add Redis caching</tspan></text>
+
+    <text x="32" y="150" class="no">No:</text>
+    <text x="104" y="150"><tspan class="body">the slow page makes 40 queries (</tspan><tspan class="code">orders/page.tsx</tspan><tspan class="body">),</tspan></text>
+    <text x="104" y="176" class="body">and caching would only hide that.</text>
+    <text x="32" y="216" class="yes">Yes:</text>
+    <text x="104" y="216" class="body">combine them into 2 queries, in one file.</text>
+    <text x="32" y="256" class="flip">Flip:</text>
+    <text x="104" y="256" class="body">if it's still over 200 ms after that, add Redis.</text>
+
+    <text x="32" y="306" class="dim">Reply "yes" to build that version, or "original" to build</text>
+    <text x="32" y="332" class="dim">what you asked for.</text>
+
+    <text x="32" y="384"><tspan class="prompt">&gt; </tspan><tspan class="user">yes</tspan></text>
+    <text x="104" y="384" class="dim"># builds the 2-query version</text>
+  </g>
+</svg>
