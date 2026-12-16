@@ -24,13 +24,13 @@ Reply "yes" to build that version, or "original" to build what you asked for.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kb019/no-yes/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/jelu027/no-yes/main/install.sh | bash
 ```
 
 That installs it for all your projects (`~/.claude/skills/no-yes`). For one repo only, run this from the repo root:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kb019/no-yes/main/install.sh | bash -s -- --project
+curl -fsSL https://raw.githubusercontent.com/jelu027/no-yes/main/install.sh | bash -s -- --project
 ```
 
 Running it again updates it. Or clone the repo into either folder yourself.

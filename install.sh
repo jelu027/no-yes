@@ -2,7 +2,7 @@
 # Installs no-yes into ~/.claude/skills (default) or ./.claude/skills (--project).
 set -euo pipefail
 
-REPO="https://github.com/kb019/no-yes.git"
+REPO="https://github.com/jelu027/no-yes.git"
 
 if [[ "${1:-}" == "--project" ]]; then
   DEST=".claude/skills/no-yes"
