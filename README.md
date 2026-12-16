@@ -72,6 +72,10 @@ More in [examples/examples.md](examples/examples.md).
 - **Under 100 words.**
 - **Only on `/no-yes`.**
 
+## How it differs
+
+Skills like sycophancy-challenger, go-no-go and devil-advocate push back too, but they mostly stop at criticism or a verdict. no-yes makes sure every no comes with a yes you can build, and it builds it when you say so.
+
 ## Tests
 
 ```bash
