@@ -2,6 +2,8 @@ name: check
 
 on:
   push:
+    tags: ["v*"]
+    branches: ["**"]
   pull_request:
 
 jobs:
@@ -10,3 +12,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash tests/check.sh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build claude.ai zip
+        run: python scripts/package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: no-yes
+          path: dist/no-yes.zip
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/package.py
+      - name: Attach zip to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 \
+            || gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" dist/no-yes.zip --clobber
