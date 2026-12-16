@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 (2026-12-16)
+
+- Works in Claude web and the desktop app: upload `no-yes.zip` from the release.
+- `scripts/package.py` builds the zip and checks it against the upload rules.
+- CI builds the zip on every push and attaches it to releases on `v*` tags.
+- README: banner, demo card, how-it-works diagram, examples table.
+
 ## 0.1.0 (2026-12-16)
 
 First release.
