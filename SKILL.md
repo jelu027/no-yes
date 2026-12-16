@@ -70,7 +70,8 @@ Reply in exactly this shape and nothing else:
 Reply "yes" to build that version, or "original" to build what you asked for.
 ```
 
-Then stop. Don't edit any files yet.
+Then stop. Don't edit any files yet. For the tone and length to aim for, see
+`examples/examples.md`.
 
 ## Step 6: Go
 
