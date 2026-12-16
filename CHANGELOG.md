@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-16)
+
+- Installs as a Claude Code plugin: `/plugin install no-yes --marketplace jelu027/no-yes`.
+- The skill moved to `skills/no-yes/`. `install.sh` still works as a fallback.
+- `tests/check.sh` checks that the plugin manifests agree.
+
 ## 0.2.0 (2026-12-16)
 
 - Works in Claude web and the desktop app: upload `no-yes.zip` from the release.
