@@ -21,6 +21,28 @@ for ref in $(grep -o '`SKILL_DIR/[^`]*`' "$SKILL" | tr -d '`' | sed 's|^SKILL_DI
   [[ -f "$(dirname "$SKILL")/$ref" ]] || err "SKILL.md references missing file $ref"
 done
 
+# Plugin manifests: valid JSON, same name and version in both
+PY=python3; $PY -c '' 2>/dev/null || PY=python
+manifest_err=$($PY - "$ROOT" 2>&1 <<'EOF'
+import json, sys
+root = sys.argv[1]
+p = json.load(open(f"{root}/.claude-plugin/plugin.json"))
+m = json.load(open(f"{root}/.claude-plugin/marketplace.json"))
+entry = next((e for e in m["plugins"] if e["name"] == p["name"]), None)
+if p["name"] != "no-yes":
+    print("plugin.json name must be no-yes")
+elif entry is None:
+    print("marketplace.json doesn't list no-yes")
+elif entry.get("version") != p.get("version"):
+    print(f"version mismatch: plugin.json {p.get('version')}, marketplace.json {entry.get('version')}")
+EOF
+)
+[[ -z "$manifest_err" ]] || err "$manifest_err"
+
+if command -v claude >/dev/null; then
+  claude plugin validate "$ROOT" >/dev/null 2>&1 || err "claude plugin validate failed"
+fi
+
 # Each example section: a "## " heading, then a reply
 section=""; body=""
 check_section() {
