@@ -89,6 +89,9 @@ Then stop. Don't edit any files yet. For the tone and length to aim for, see
 - The user supplies the Flip fact ("it's still 400 ms"): build the original idea.
 - Anything else: treat it as a normal request.
 
+"Build" means edit the project's files. Where you can't (Claude web or desktop
+without a repo), write the code or the concrete plan in the reply instead.
+
 After building the Yes version, end with one line on how to check the Flip
 (e.g. "Load /orders and check the timing; over 200 ms means Redis is next.").
 
