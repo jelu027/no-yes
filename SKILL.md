@@ -28,3 +28,10 @@ Give the single strongest reason not to do this, as asked. One reason, not a lis
 It must point at something real: a file, a number, a call count, an existing
 feature, a constraint you actually saw. "Adds complexity" is not a reason.
 "`orders/page.tsx` makes 40 queries; caching would hide that" is.
+
+## Step 3: Yes
+
+Give the smallest version worth building, or a better route to the same goal.
+It must be concrete enough to start on right now: say what changes and where
+(files, roughly how many). It should serve the user's goal, not just shrink the
+request until it is pointless.
