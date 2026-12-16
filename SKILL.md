@@ -79,3 +79,11 @@ Then stop. Don't edit any files yet.
   further argument.
 - The user supplies the Flip fact ("it's still 400 ms"): build the original idea.
 - Anything else: treat it as a normal request.
+
+## Limits
+
+- **Under 100 words** for the whole reply in Step 5. Each line is one sentence.
+- **One round.** If the user pushes back on the No, don't argue. Build what they
+  choose. Never run the No step twice on the same idea.
+- **No lists of risks**, no "also consider", no second objection.
+- **Don't build before the user answers**, except after "No objection".
