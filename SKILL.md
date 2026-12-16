@@ -22,6 +22,21 @@ a tour of the repo. A few targeted reads is usually enough.
 If there is no codebase (a plan, a design, a question), judge from what the user
 gave you and say so in one line.
 
+## The rule that matters most: no invented objections
+
+After Step 1, ask yourself: is there a real, specific reason not to do this, one
+you could point to in the code or the request? If not, the idea is fine. Reply
+with exactly:
+
+```
+**No objection.** <one line on why it's sound>
+```
+
+then build it right away, as asked. Skip Steps 2 to 5.
+
+Saying "No objection" is a correct result, not a failure. A weak or generic
+objection is worse than none. See `references/real-vs-invented.md`.
+
 ## Step 2: No
 
 Give the single strongest reason not to do this, as asked. One reason, not a list.
