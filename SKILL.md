@@ -1,6 +1,6 @@
 ---
 name: no-yes
-description: Says no first, then finds the yes. Gives the strongest reason not to do the requested change, the smallest version worth building, and the one fact that would flip the answer. Runs only when the user types /no-yes.
+description: Says no first, then finds the yes. Gives the strongest reason not to do the requested change, the smallest version worth building, and the one fact that would flip the answer. Use only when the user's message starts with /no-yes or they ask for no-yes by name, never on its own.
 argument-hint: <idea or change you're considering>
 disable-model-invocation: true
 ---
@@ -13,7 +13,9 @@ Every no comes with a yes you can build.
 
 `SKILL_DIR` below means this skill's base directory (shown when the skill loads).
 
-If `$ARGUMENTS` is empty, ask "What are you thinking of doing?" and stop.
+If the line above is empty or still shows a placeholder, the idea is whatever the
+user wrote after `/no-yes`. If there is no idea at all, ask "What are you thinking
+of doing?" and stop.
 
 ## Step 1: Look before you judge
 
@@ -21,8 +23,11 @@ Read just enough of the real project to judge this idea: the files it would touc
 what calls them, and any config, tests or numbers that bear on it. Use search, not
 a tour of the repo. A few targeted reads is usually enough.
 
-If there is no codebase (a plan, a design, a question), judge from what the user
-gave you and start the reply with "(No code to check; judging from your
+In Claude web or desktop there is usually no repo. Judge from the code, files
+and context the user shared in the conversation instead.
+
+If there is no code at all (a plan, a design, a question), judge from what the
+user gave you and start the reply with "(No code to check; judging from your
 description.)".
 
 ## The rule that matters most: no invented objections
