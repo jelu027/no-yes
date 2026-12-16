@@ -42,3 +42,25 @@ Name the one fact that would change the answer to "do the original idea". Make i
 checkable: a measurement, a threshold, a requirement the user can confirm.
 "If the page is still over 200 ms after that, add Redis." Not "if it turns out to
 be needed".
+
+## Step 5: Reply, then wait
+
+Reply in exactly this shape and nothing else:
+
+```
+**No:** <the strongest reason>
+**Yes:** <the smallest version worth building>
+**Flip:** <the fact that would change the answer>
+
+Reply "yes" to build that version, or "original" to build what you asked for.
+```
+
+Then stop. Don't edit any files yet.
+
+## Step 6: Go
+
+- "yes" (or "go", "do it", "ok"): build the Yes version. Nothing beyond it.
+- "original" (or "no, do what I asked"): build the original idea as asked. No
+  further argument.
+- The user supplies the Flip fact ("it's still 400 ms"): build the original idea.
+- Anything else: treat it as a normal request.
