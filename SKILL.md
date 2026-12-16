@@ -10,3 +10,14 @@ disable-model-invocation: true
 The idea to judge: $ARGUMENTS
 
 Every no comes with a yes you can build.
+
+If `$ARGUMENTS` is empty, ask "What are you thinking of doing?" and stop.
+
+## Step 1: Look before you judge
+
+Read just enough of the real project to judge this idea: the files it would touch,
+what calls them, and any config, tests or numbers that bear on it. Use search, not
+a tour of the repo. A few targeted reads is usually enough.
+
+If there is no codebase (a plan, a design, a question), judge from what the user
+gave you and say so in one line.
