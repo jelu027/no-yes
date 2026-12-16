@@ -35,3 +35,10 @@ Give the smallest version worth building, or a better route to the same goal.
 It must be concrete enough to start on right now: say what changes and where
 (files, roughly how many). It should serve the user's goal, not just shrink the
 request until it is pointless.
+
+## Step 4: Flip
+
+Name the one fact that would change the answer to "do the original idea". Make it
+checkable: a measurement, a threshold, a requirement the user can confirm.
+"If the page is still over 200 ms after that, add Redis." Not "if it turns out to
+be needed".
