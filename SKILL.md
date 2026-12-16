@@ -21,3 +21,10 @@ a tour of the repo. A few targeted reads is usually enough.
 
 If there is no codebase (a plan, a design, a question), judge from what the user
 gave you and say so in one line.
+
+## Step 2: No
+
+Give the single strongest reason not to do this, as asked. One reason, not a list.
+It must point at something real: a file, a number, a call count, an existing
+feature, a constraint you actually saw. "Adds complexity" is not a reason.
+"`orders/page.tsx` makes 40 queries; caching would hide that" is.
