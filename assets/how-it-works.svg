@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="How no-yes works: look at the code, then either No objection and build, or No, Yes, Flip, wait for your reply, then build">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#6e7681"/>
+    </marker>
+    <style>
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 2; }
+      .num { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font: 700 24px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 16px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .link { stroke: #6e7681; stroke-width: 2; fill: none; }
+      .tag { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="330" rx="20" fill="#0d1117"/>
+
+  <!-- 01 Look -->
+  <g transform="translate(30 30)">
+    <rect class="box" width="190" height="150" rx="12" style="stroke:#a5d6ff"/>
+    <text class="num" x="20" y="34" fill="#a5d6ff">01</text>
+    <text class="title" x="20" y="72">Look</text>
+    <text class="sub" x="20" y="102">reads only the files</text>
+    <text class="sub" x="20" y="124">the idea would touch</text>
+  </g>
+  <path class="link" d="M224 105H250" marker-end="url(#arrow)"/>
+
+  <!-- 02 No -->
+  <g transform="translate(254 30)">
+    <rect class="box" width="190" height="150" rx="12" style="stroke:#ff7b72"/>
+    <text class="num" x="20" y="34" fill="#ff7b72">02</text>
+    <text class="title" x="20" y="72">No</text>
+    <text class="sub" x="20" y="102">one real reason,</text>
+    <text class="sub" x="20" y="124">from your code</text>
+  </g>
+  <path class="link" d="M448 105H474" marker-end="url(#arrow)"/>
+
+  <!-- 03 Yes -->
+  <g transform="translate(478 30)">
+    <rect class="box" width="190" height="150" rx="12" style="stroke:#7ee787"/>
+    <text class="num" x="20" y="34" fill="#7ee787">03</text>
+    <text class="title" x="20" y="72">Yes</text>
+    <text class="sub" x="20" y="102">smallest version</text>
+    <text class="sub" x="20" y="124">worth building</text>
+  </g>
+  <path class="link" d="M672 105H698" marker-end="url(#arrow)"/>
+
+  <!-- 04 Flip -->
+  <g transform="translate(702 30)">
+    <rect class="box" width="190" height="150" rx="12" style="stroke:#f2cc60"/>
+    <text class="num" x="20" y="34" fill="#f2cc60">04</text>
+    <text class="title" x="20" y="72">Flip</text>
+    <text class="sub" x="20" y="102">the one fact that</text>
+    <text class="sub" x="20" y="124">changes the answer</text>
+  </g>
+  <path class="link" d="M896 105H922" marker-end="url(#arrow)"/>
+
+  <!-- 05 Go -->
+  <g transform="translate(926 30)">
+    <rect class="box" width="244" height="150" rx="12" style="stroke:#d2a8ff"/>
+    <text class="num" x="20" y="34" fill="#d2a8ff">05</text>
+    <text class="title" x="20" y="72">Go</text>
+    <text class="sub" x="20" y="102">waits for your reply,</text>
+    <text class="sub" x="20" y="124">then builds it</text>
+  </g>
+
+  <!-- shortcut: no objection -->
+  <path class="link" d="M125 184V250H1040V184" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+  <rect x="430" y="232" width="340" height="36" rx="18" fill="#0d1117" stroke="#7ee787" stroke-width="2"/>
+  <text x="600" y="256" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#7ee787">Idea is fine? "No objection." → build</text>
+  <text x="600" y="300" text-anchor="middle" class="tag">yes → small version · original → your idea · flip fact → your idea</text>
+</svg>
